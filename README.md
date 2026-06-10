@@ -2,7 +2,7 @@
 
 A simple starter project.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and run the script:
 
@@ -12,5 +12,5 @@ python hello.py
 
 ## Features
 
-- Prints a freindly greeting
-- Easy to custmize
+- Prints a friendly greeting
+- Easy to customize
